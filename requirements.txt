@@ -4,3 +4,5 @@ pyarrow
 jupyter
 matplotlib
 numpy
+scipy
+pytest
